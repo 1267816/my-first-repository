@@ -9,3 +9,41 @@ a->b
 a->c
 b->c
 */
+
+#include <stdio.h>
+
+void move(char x,char y) {
+	printf("%c->%c\n",x,y);
+}
+
+void hidden_hanoi(int n,char x,char y,char z,int *pcnt) {
+	// 将n个盘从x座借助y座移到z座
+	if (n==1) {
+		(*pcnt)++;
+	} else {
+		hidden_hanoi(n-1,x,z,y,pcnt);
+		(*pcnt)++;
+		hidden_hanoi(n-1,y,x,z,pcnt);
+	}
+}
+
+void hanoi(int n,char x,char y,char z) {
+	// 将n个盘从x座借助y座移到z座
+	if (n==1) {
+		move(x,z);
+	} else {
+		hanoi(n-1,x,z,y);
+		move(x,z);
+		hanoi(n-1,y,x,z);
+	}
+}
+
+int main(void) {
+	int cnt=0;
+	int n;
+	scanf("%d",&n);
+	hidden_hanoi(n,'a','b','c',&cnt);
+	printf("%d\n",cnt);
+	hanoi(n,'a','b','c');
+	return 0;
+}

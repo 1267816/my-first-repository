@@ -7,3 +7,23 @@
 输出：
 6227020800
 */
+
+#include <stdio.h>
+
+long long f(int n) {
+	long long ret;
+	if (n==0) {
+		ret=1;
+	} else {
+		ret=n*f(n-1);
+	}
+	return ret;
+}
+
+int main(void) {
+	int n;
+	scanf("%d",&n);
+	printf("%lld",f(n));
+	
+	return 0;
+}
