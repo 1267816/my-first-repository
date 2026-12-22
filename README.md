@@ -3,7 +3,7 @@
 计算机科学与技术专业大一学生的练习仓库，存放 C 语言课程练习、前端入门练习和 Markdown 笔记。
 
 <!-- BEGIN AUTO-STATS:overview -->
-仓库统计（自动生成于 2026-12-15）：C 语言练习 121 个 `.c` 文件 · 课程课件 30 份 · C 语言笔记 32 篇 · 前端练习 19 个 HTML · Markdown 笔记 2 份。
+仓库统计（自动生成于 2026-12-22）：C 语言练习 121 个 `.c` 文件 · 课程课件 30 份 · C 语言笔记 32 篇 · 前端练习 19 个 HTML · Markdown 笔记 2 份。
 <!-- END AUTO-STATS:overview -->
 
 ## 目录
@@ -132,8 +132,8 @@ Lyra 工程在 `D:\LyraStarterGame`，派生数据缓存重定向到 `D:\UnrealE
 ## 竞赛与学习路线
 
 竞赛相关的内容集中在 [`ACM-ICPC/`](ACM-ICPC/README.md)：选拔流程与难度估算、九周备赛计划、
-每日训练模板、易错清单、平台清单都在那里（`ACM-ICPC/10.5.md` 是原始建议记录）。
-分阶段打勾清单见 [`ACM-ICPC/pre-competition-checklist.md`](ACM-ICPC/pre-competition-checklist.md)。
+每日训练模板、易错清单、平台清单都在那里（`ACM-ICPC/01-新生赛阶段/01-备赛/10.5.md` 是原始建议记录）。
+分阶段打勾清单见 [`ACM-ICPC/01-新生赛阶段/01-备赛/pre-competition-checklist.md`](ACM-ICPC/01-新生赛阶段/01-备赛/pre-competition-checklist.md)。
 
 一句话版：为 **12 月的 ACM 程序设计新生赛**（个人赛、5 小时、约 12–13 题、牛客判题、罚时 20 分钟）
 备赛。赛前只做两件事——基础算法（模拟、枚举、排序、前缀和、二分、双指针、贪心、基础数学）、
